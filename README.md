@@ -17,7 +17,7 @@ An intelligent, bilingual (Arabic & English) AI Agent built with **LangChain (`l
 ## 🏗️ Project Architecture
 
 ```text
-calendar-ai-assistant/
+calendar-ai-agent/
 ├── app.py               # Gradio web interface & chat history management
 ├── agent.py             # LangChain classic tool-calling agent & Gemini LLM setup
 ├── calendar_tools.py    # Custom LangChain @tool wrappers for Google Calendar API
@@ -42,8 +42,8 @@ calendar-ai-assistant/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/aboodyal1996/calendar-ai-assistant.git](https://github.com/aboodyal1996/calendar-ai-assistant.git)
-cd calendar-ai-assistant
+git clone [https://github.com/aboodyal1996/calendar-ai-agent.git](https://github.com/aboodyal1996/calendar-ai-agent.git)
+cd calendar-ai-agent
 ```
 
 ### 2. Create & Activate a Virtual Environment
